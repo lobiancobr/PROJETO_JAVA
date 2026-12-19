@@ -1,4 +1,4 @@
-<b>PROJETO CRUD EM JAVA</b>
+<b>PROJETO CRUD EM JAVA (em reestruturação)</b>
 
 <b>Objetivo</b>: ensinar, passo a passo, a criação de um projeto completo (CRUD) em Java
 
